@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# PHP
+vendor/
+composer.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+config.local.php

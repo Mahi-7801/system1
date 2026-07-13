@@ -1,0 +1,93 @@
+/* Enterprise HRMS - Employee Dashboard Theme */
+body { background: #0a0a14; color: #e0e0e0; font-family: 'Segoe UI', sans-serif; overflow-x: hidden; }
+
+/* Sidebar */
+.emp-sidebar {
+    width: 250px; position: fixed; top: 0; left: 0; bottom: 0;
+    background: #12121e; border-right: 1px solid #1e1e30;
+    overflow-y: auto; z-index: 1000;
+}
+.emp-sidebar .nav-link {
+    color: #8a8aa0; padding: 0.6rem 1rem; border-radius: 8px; margin: 1px 0; font-size: 0.85rem; transition: all 0.2s;
+}
+.emp-sidebar .nav-link:hover { background: rgba(85,110,230,0.08); color: #fff; }
+.emp-sidebar .nav-link.active { background: linear-gradient(135deg, #556ee6, #3b5de7); color: #fff; }
+.emp-sidebar .nav-link i { width: 1.4rem; }
+
+/* Main */
+.emp-main { margin-left: 250px; min-height: 100vh; }
+
+/* Top bar */
+.emp-topbar {
+    display: flex; align-items: center; padding: 0.75rem 1.5rem;
+    background: #12121e; border-bottom: 1px solid #1e1e30; position: sticky; top: 0; z-index: 999;
+}
+
+/* Avatar */
+.avatar-circle {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: linear-gradient(135deg, #556ee6, #3b5de7);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; font-weight: bold; color: #fff;
+}
+
+/* Stat cards */
+.stat-card-sm {
+    border-radius: 12px; padding: 1rem 1.25rem;
+    background: #1a1a2e; border: 1px solid #2b2b3d;
+}
+.stat-value-sm { font-size: 1.6rem; font-weight: 700; }
+.stat-label-sm { font-size: 0.75rem; color: #a6b0cf; text-transform: uppercase; letter-spacing: 0.3px; }
+
+/* Cards */
+.card { background: #16162a; border: 1px solid #1e1e30; border-radius: 12px; }
+.card-header { background: transparent; border-bottom: 1px solid #1e1e30; padding: 1rem 1.25rem; font-weight: 600; }
+
+/* Time Clock */
+.time-clock-card {
+    background: linear-gradient(135deg, #1a1a3e 0%, #0d0d1a 100%);
+    border: 1px solid #2a2a5e; border-radius: 16px;
+}
+.time-clock-card .display-1 { font-weight: 700; letter-spacing: 2px; }
+.camera-preview { min-height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+/* Table */
+.table { color: #e0e0e0; margin-bottom: 0; }
+.table th { border-bottom: 2px solid #1e1e30; color: #8a8aa0; font-size: 0.75rem; text-transform: uppercase; }
+.table td { border-color: #1e1e30; vertical-align: middle; }
+
+/* Form */
+.form-control, .form-select {
+    background: #0e0e1e; border: 1px solid #2b2b3d; color: #e0e0e0;
+}
+.form-control:focus { background: #0e0e1e; border-color: #556ee6; color: #fff; box-shadow: 0 0 0 0.2rem rgba(85,110,230,0.15); }
+
+/* Live indicator */
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #34c38f; display: inline-block; animation: pulse 2s infinite; }
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+
+/* Toast */
+.toast-container { position: fixed; top: 20px; right: 20px; z-index: 9999; }
+.fade-in { animation: fadeIn 0.3s ease-in; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a14; }
+::-webkit-scrollbar-thumb { background: #2b2b3d; border-radius: 2px; }
+
+/* Responsive */
+@media (max-width: 991px) {
+    .emp-sidebar { left: -260px; transition: left 0.3s; }
+    .emp-sidebar.show-mobile { left: 0; }
+    .emp-main { margin-left: 0; }
+}
+
+/* Status badges */
+.status-present { background: rgba(52,195,143,0.15); color: #34c38f; }
+.status-late { background: rgba(241,180,76,0.15); color: #f1b44c; }
+.status-absent { background: rgba(244,106,106,0.15); color: #f46a6a; }
+
+/* Quick links */
+.btn-outline-info { border-color: #2b2b5e; color: #8a8ac0; }
+.btn-outline-info:hover { background: #556ee6; border-color: #556ee6; color: #fff; }

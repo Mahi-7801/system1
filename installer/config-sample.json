@@ -1,0 +1,20 @@
+{
+  "app": {
+    "name": "Enterprise HRMS",
+    "version": "2.0.0",
+    "api_url": "http://localhost/api",
+    "supabase_url": "https://nfyvyvcakczhuqvautko.supabase.co",
+    "supabase_anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5meXZ5dmNha2N6aHVxdmF1dGtvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODM5MjUzMDYsImV4cCI6MjA5OTUwMTMwNn0.14_bW2kCKLHk5BUj3F5qc2nfCmBKanXc8NheLlB4UWY"
+  },
+  "features": {
+    "face_recognition": true,
+    "gps_tracking": true,
+    "auto_checkin": false,
+    "notifications": true
+  },
+  "defaults": {
+    "work_start_time": "09:00",
+    "work_end_time": "18:00",
+    "late_threshold_minutes": 15
+  }
+}
