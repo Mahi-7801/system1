@@ -1,0 +1,11 @@
+{
+    "name": "enterprise/hrms",
+    "description": "Enterprise HRMS with Supabase",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pgsql": "*",
+        "ext-json": "*"
+    }
+}
